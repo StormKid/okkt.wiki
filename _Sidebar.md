@@ -4,6 +4,7 @@
 * [Post请求](https://github.com/StormKid/okhttpkt/wiki/API)
 * [文件上传](https://github.com/StormKid/okhttpkt/wiki/API)
 * [文件下载](https://github.com/StormKid/okhttpkt/wiki/API)
-* [系统文件下载--只针对下载APK](https://github.com/StormKid/okhttpkt/wiki/API)
+
 ## 其他
 * [API](https://github.com/StormKid/okhttpkt/wiki/API)
+* [系统文件下载--只针对下载APK](https://github.com/StormKid/okhttpkt/wiki/API)
