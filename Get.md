@@ -30,6 +30,27 @@ fun doGet(){
 
 ### 3、自定义请求
 ```kotlin
+  class MainActivity : AppCompatActivity(),CallbackRule<YourDataClass>,OtherCallback{
+    override suspend fun onSuccess(entity: YourDataClass, flag: String) {
+    }
 
+    override suspend fun onFailed(error: String) {
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        setContentView(R.layout.activity_main)
+        Okkt.instance.Builder().setUrl("/part").setParams(hashMapOf("id" to "what")).setFlag("any").get(this)
+    }
+
+    ....
+    override fun otherCallbackFunction(){}
+
+}
 
 ```
+
+|方法名|参数类型|方法描述|
+|--|--|
+|setParams|HashMap|拼接在url字符串后面的请求参数|
+|setFlag|String|请求标志，根据不同请求标志来识别对应的请求从而在success中进行分别对应|
