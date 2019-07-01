@@ -53,4 +53,4 @@ class BaseApplication:Application (){
         const val COMMOM_TYPE = "COMMOM_TYPE"
 
 ```
-默认是仅支持 HTTP请求对象 ，可选支持 HTTPS的请求对象以及自定义 COMMOM 的请求对象，自定义的对象为一个白对象，需要调用```OkHttpClientBuilder.Builder类中的规范方法```来进行自定义调教okhttp。从而通过此来达到各类的请求适配。
+**特别注意：默认是仅支持 HTTP请求对象 ，可选支持 HTTPS的请求对象以及自定义 COMMOM 的请求对象，自定义的对象为一个白对象，需要调用```OkHttpClientBuilder.Builder类中的规范方法```来进行自定义调教okhttp。从而通过此来达到各类的请求适配。**
