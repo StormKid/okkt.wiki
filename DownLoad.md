@@ -19,13 +19,15 @@ Okkt.instance.Builder().setFilePath("path").setFullUrl("http://xxxxxx").downLoad
 }
 
 ```
-用户使用方法
+**用户使用方法：**
+
 |方法名|参数类型|方法描述|
 |--|--|--|
 |setFilePath|String|文件下载后保存的地址|
 |setFullUrl|String|文件下载对应单独的url，很多文件下载的URL与base不同，所以提供此方法修改URL|
 
-回调方法
+**回调方法：**
+
 |方法名|参数|方法描述|
 |--|--|--|
 |getProgress|progress:Int|回调获取请求进度|
