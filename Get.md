@@ -1,7 +1,7 @@
 ### 1、直接请求
 ```kotlin
 fun doGet(){
-    Okkt.instance.Builder().setUrl("/part").getString(object:CallbackRule<String>{
+    Okkt.instance.Builder().setUrl("/part").getString(object:StringCallback{
             override suspend fun onSuccess(entity: String, flag: String) {
             }
 
