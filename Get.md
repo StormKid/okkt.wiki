@@ -17,7 +17,7 @@ fun doGet(){
 data class MyData(val msg:String,val data:Any,val code:Int)
 
 fun doGet(){
-    Okkt.instance.Builder().setUrl("/part").getString(object:CallbackRule<MyData>{
+    Okkt.instance.Builder().setUrl("/part").get(object:CallbackRule<MyData>{
             override suspend fun onSuccess(entity: MyData, flag: String) {
             }
 
