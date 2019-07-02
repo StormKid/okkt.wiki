@@ -1,5 +1,5 @@
 ## 开始使用
-* [初始化前配置](https://github.com/StormKid/okhttpkt/wiki/Before Config)
+* [初始化前配置](https://github.com/StormKid/okhttpkt/wiki/BeforeConfig)
 * [初始化](https://github.com/StormKid/okhttpkt/wiki/Config)
 * [Get请求](https://github.com/StormKid/okhttpkt/wiki/Get)
 * [Post请求](https://github.com/StormKid/okhttpkt/wiki/Post)
