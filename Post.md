@@ -1,7 +1,7 @@
 ### 1、直接请求
 ```kotlin
 fun doPost(){
-  Okkt.instance.Builder().setUrl("/part").postString(object:CallbackRule<String>{
+  Okkt.instance.Builder().setUrl("/part").postString(object:StringCallback{
             override suspend fun onSuccess(entity: String, flag: String) {
             }
 
