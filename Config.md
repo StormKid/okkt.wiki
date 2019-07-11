@@ -35,6 +35,7 @@ class BaseApplication:Application (){
 |setErr|String|"网络链接失效，请检查网络连接"|请求错误的时候弹出的提示内容|
 |setTimeOut|Long|5000L|请求超时时间|
 |isNeedCookie|Boolean|false|是否需要操作cookie|
+|isAllowRedirect|Boolean|true|是否支持重定向|
 
 **单独描述：setClientType 方法**
 有两个不同的值：
