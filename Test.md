@@ -16,3 +16,9 @@
 
 
 ```
+
+|方法名|参数类型|方法描述|
+|--|--|--|
+|setParams|HashMap|拼接在url字符串后面的请求参数|
+|putBody|HashMap|给post请求提供请求体参数|
+|setUrl|String|忽略请求base，直接输入的url|
