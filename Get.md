@@ -55,3 +55,4 @@ fun doGet(){
 |setParams|HashMap|拼接在url字符串后面的请求参数|
 |setFlag|String|请求标志，根据不同请求标志来识别对应的请求从而在success中进行分别对应|
 |setUrl|String|请求base后拼接的内容|
+|setFullUrl|String|忽略请求base，直接输入的url|
