@@ -5,6 +5,7 @@
 * [Post请求](https://github.com/StormKid/okhttpkt/wiki/Post)
 * [文件上传](https://github.com/StormKid/okhttpkt/wiki/UpLoad)
 * [文件下载](https://github.com/StormKid/okhttpkt/wiki/DownLoad)
+* [websocket](https://github.com/StormKid/okhttpkt/wiki/websocket)
 
 ## 其他
 * [测试请求功能](https://github.com/StormKid/okhttpkt/wiki/Test)
