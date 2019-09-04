@@ -10,13 +10,15 @@
      OkWebsocket.instance.Builder().setUrl(url).build().startSocket(object :
                 WebsocketCallbackRule<String> {
                 override suspend fun onMessageSuccess(massage: String) {
-                    click.text = massage
+                    // 处理成功
                 }
 
                 override suspend fun onSocketDrop(err: String) {
+                    // 处理失败
                 }
 
                 override suspend fun onClosed() {
+                    // 关闭socket后再做的处理
                 }
 
             })
