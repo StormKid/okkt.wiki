@@ -9,7 +9,7 @@ class BaseApplication:Application (){
 }
 
 ```
-> 此处不可以忽略base，必须强制要求规范代码。
+> **此处不可以忽略base里填写的域名，必须强制要求规范代码。**
 
 ### 2、各种带功能的初始化
 ```kotlin
